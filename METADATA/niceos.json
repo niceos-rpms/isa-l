@@ -1,0 +1,158 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:intel:isa-l:*:*:*:*:*:*:*:*",
+      "reason": "github intel/isa-l"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:isa-l:isa-l:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "gcc",
+      "libtool",
+      "make",
+      "nasm"
+    ],
+    "Requires": [
+      "isa-l(x86-64) = 2.31.1-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/isa-l@2.31.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "caee10b418138922afb0ffee091290245dd41d1c92c8cca8edccc456c0521402",
+  "metadata_format": 2,
+  "package_dir": "isa-l",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/isa-l.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "isa-l-2.31.1.tar.gz",
+        "gost12": "b5a2933e5abc31ef0836e85a1d857b90dd2f4d99364a45b6b8dc2bb77487f372",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "isa-l-2.31.1.tar.gz",
+        "remote_url": "https://github.com/intel/isa-l/archive/v2.31.1/isa-l-2.31.1.tar.gz",
+        "sha256": "e1d5573a4019738243b568ab1e1422e6ab7557c5cae33cc8686944d327ad6bb4",
+        "size": 741732,
+        "token": "https://github.com/intel/isa-l/archive/v2.31.1/isa-l-2.31.1.tar.gz",
+        "wanted": "isa-l-2.31.1.tar.gz"
+      },
+      {
+        "dst_name": "0001-Address-compiler-warnings-on-ppc64le-and-s390x.patch",
+        "gost12": "568b9b8068d62c514b0e548645effaed2c48ba0b29dd4ef4845e4be99db704f1",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "0001-Address-compiler-warnings-on-ppc64le-and-s390x.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/isa-l/raw/rawhide/f/0001-Address-compiler-warnings-on-ppc64le-and-s390x.patch",
+        "sha256": "fe533b6e92ce70f0f2e48aab2d6530c5aee783bcc5fa4e9ade14a2f797a4c8dc",
+        "size": 5295,
+        "token": "https://src.fedoraproject.org/rpms/isa-l/raw/rawhide/f/0001-Address-compiler-warnings-on-ppc64le-and-s390x.patch",
+        "wanted": "0001-Address-compiler-warnings-on-ppc64le-and-s390x.patch"
+      },
+      {
+        "dst_name": "0001-igzip-fix-header-construction-in-Big-Endian-systems.patch",
+        "gost12": "bef2350fc54447c54788a854bf299a7ef8282d9df5fa4341b9095a305fa1a649",
+        "index": 2,
+        "kind": "Patch",
+        "pool_path": "0001-igzip-fix-header-construction-in-Big-Endian-systems.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/isa-l/raw/rawhide/f/0001-igzip-fix-header-construction-in-Big-Endian-systems.patch",
+        "sha256": "b6698b2277fa2319e32e49779a2106c890dacf2f8f4f4558ffb4d4de7a137637",
+        "size": 1338,
+        "token": "https://src.fedoraproject.org/rpms/isa-l/raw/rawhide/f/0001-igzip-fix-header-construction-in-Big-Endian-systems.patch",
+        "wanted": "0001-igzip-fix-header-construction-in-Big-Endian-systems.patch"
+      },
+      {
+        "dst_name": "0001-Address-type-mismatch-warnings-on-aarch64.patch",
+        "gost12": "61d5717b0d580793a0edb9a637b4e39c9e413539b5ca7f2a44920bea7b645b20",
+        "index": 3,
+        "kind": "Patch",
+        "pool_path": "0001-Address-type-mismatch-warnings-on-aarch64.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/isa-l/raw/rawhide/f/0001-Address-type-mismatch-warnings-on-aarch64.patch",
+        "sha256": "018a7fd302c35b366a02182f69834220870cdad65df4661f55bbbe78cd5e8c86",
+        "size": 36231,
+        "token": "https://src.fedoraproject.org/rpms/isa-l/raw/rawhide/f/0001-Address-type-mismatch-warnings-on-aarch64.patch",
+        "wanted": "0001-Address-type-mismatch-warnings-on-aarch64.patch"
+      },
+      {
+        "dst_name": "0001-igzip-Fix-aarch64-registry-width-for-bfinal.patch",
+        "gost12": "c3ebe7ab956fa0a12786d817b6d6d197c8651ea7d542898d0302d2b452c1c7ec",
+        "index": 4,
+        "kind": "Patch",
+        "pool_path": "0001-igzip-Fix-aarch64-registry-width-for-bfinal.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/isa-l/raw/rawhide/f/0001-igzip-Fix-aarch64-registry-width-for-bfinal.patch",
+        "sha256": "24bf1b28de9e18f04003d497ec8332b35cd632576f2a347f2b95e0f30656a703",
+        "size": 1630,
+        "token": "https://src.fedoraproject.org/rpms/isa-l/raw/rawhide/f/0001-igzip-Fix-aarch64-registry-width-for-bfinal.patch",
+        "wanted": "0001-igzip-Fix-aarch64-registry-width-for-bfinal.patch"
+      }
+    ],
+    "patches_total": 4,
+    "sources_total": 1,
+    "total": 5
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.31.1-1",
+    "gost12": "c810021a418586c5f42ced16210502adbe664d0a44df82b4970d58d0c1ff1ce2",
+    "license": "BSD-3-Clause",
+    "name_tag": "isa-l",
+    "preprocessed_sha256": "e25b22135dc0ffd36cd82fe650baeebf05a7e8148cf2dd9d8259f2135b01afda",
+    "release": "1",
+    "sha256": "cdb0ee40266ee53d9bb4f7fd4a0b4f79413f91a22a69e1d126896af1ce3b2cba",
+    "summary": "Intel(R) Intelligent Storage Acceleration Library",
+    "url": "https://github.com/intel/isa-l",
+    "version": "2.31.1"
+  },
+  "upstream_hints": {
+    "github": [
+      "intel/isa-l"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "src.fedoraproject.org"
+    ]
+  }
+}

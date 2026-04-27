@@ -1,0 +1,67 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "isa-l",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2.31.1-1",
+        "old": "2.31.1-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "isa-l",
+        "old": "isa-l"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2.31.1",
+        "old": "2.31.1"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 5,
+      "old_total": 5,
+      "removed": [],
+      "unchanged": [
+        "0001-Address-compiler-warnings-on-ppc64le-and-s390x.patch",
+        "0001-Address-type-mismatch-warnings-on-aarch64.patch",
+        "0001-igzip-Fix-aarch64-registry-width-for-bfinal.patch",
+        "0001-igzip-fix-header-construction-in-Big-Endian-systems.patch",
+        "isa-l-2.31.1.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "cdb0ee40266ee53d9bb4f7fd4a0b4f79413f91a22a69e1d126896af1ce3b2cba",
+      "exists_in_core": true,
+      "new_sha256": "cdb0ee40266ee53d9bb4f7fd4a0b4f79413f91a22a69e1d126896af1ce3b2cba",
+      "old_lock_sha256": "cdb0ee40266ee53d9bb4f7fd4a0b4f79413f91a22a69e1d126896af1ce3b2cba"
+    },
+    "spec_file": "isa-l.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "isa-l",
+  "run_id": "20260427T175349Z"
+}
